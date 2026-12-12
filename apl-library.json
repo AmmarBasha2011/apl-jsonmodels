@@ -1,0 +1,20 @@
+{
+  "name": "jsonmodels",
+  "package": "jsonmodels",
+  "version": "1.0.0",
+  "title": "مكتبة jsonmodels للغة APL",
+  "description": "مكتبة jsonmodels للغة APL. كلمات عربية للغة APL تلف حزمة jsonmodels.",
+  "entry": "jsonmodels_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonmodels"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonmodels"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonmodels"
+}
