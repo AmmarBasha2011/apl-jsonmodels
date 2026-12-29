@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة jsonmodels للغة APL
 
 مكتبة jsonmodels للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsonmodels`.
